@@ -1,0 +1,9 @@
+compound,seed,n_heavy,centroid_shift_A,pose_RMSD_no_alignment_A,max_atom_displacement_A
+Astaxanthin_3S3S_conf08,seed3102,44,1.804,3.13,6.104
+Astaxanthin_3S3S_conf08,seed3103,44,1.637,2.524,4.89
+Fucoxanthin_conf06,seed3102,48,0.473,3.012,9.721
+Fucoxanthin_conf06,seed3103,48,1.38,17.95,26.209
+Fucoxanthinol_conf11,seed3102,45,0.256,0.301,0.395
+Fucoxanthinol_conf11,seed3103,45,0.102,1.591,3.394
+Phycocyanobilin_conf02,seed3102,43,0.07,0.476,2.839
+Phycocyanobilin_conf02,seed3103,43,0.128,0.218,0.57

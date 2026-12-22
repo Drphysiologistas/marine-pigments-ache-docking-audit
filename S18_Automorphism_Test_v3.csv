@@ -1,0 +1,5 @@
+ligand,heavy_atoms,bonds,automorphisms_found,max_atom_shift_A,max_interatomic_distance_A,reach,end_to_end_symmetry
+Fucoxanthin,48,50,4,2.50,26.4,0.09,no
+Fucoxanthinol,45,47,4,2.51,24.2,0.10,no
+Astaxanthin,44,45,8,28.60,28.6,1.00,yes
+Phycocyanobilin,43,46,4,2.30,14.5,0.16,no

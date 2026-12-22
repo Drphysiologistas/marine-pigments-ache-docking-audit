@@ -1,0 +1,20 @@
+{
+  "center": [
+    -14.108464285714291,
+    -43.83271428571428,
+    27.669928571428574
+  ],
+  "box": [
+    28.0,
+    20.0,
+    25.0
+  ],
+  "seeds": [
+    4101,
+    4102
+  ],
+  "exhaustiveness": 16,
+  "vina_version": "AutoDock Vina f458505-mod",
+  "python": "3.13.16",
+  "receptor_sha256": "2e68fc3763fdc43fcc9e2a059cf50a7606885a5ba1446f2c273595113f57ab0a"
+}

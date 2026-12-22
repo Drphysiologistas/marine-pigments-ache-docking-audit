@@ -1,0 +1,4 @@
+Ligand,Donor_residue,Donor_atom,Donor_AD_type,Acceptor_residue,Acceptor_atom,Acceptor_AD_type,Donor_side,D_A_A,H_A_A,D_H_A_angle_deg,Interpretation
+Fucoxanthin,TYR A 133,OH,OA,UNL     1,O,OA,protein,2.711,1.783,154.7,geometry-supported candidate; donor/acceptor chemistry and protonation not independently validated
+Fucoxanthin,UNL     1,O,OA,TYR A 124,OH,OA,ligand,3.12,2.235,147.8,geometry-supported candidate; donor/acceptor chemistry and protonation not independently validated
+Phycocyanobilin,UNL     1,N,N,TYR A 341,O,OA,ligand,2.74,1.909,134.1,geometry-supported candidate; donor/acceptor chemistry and protonation not independently validated

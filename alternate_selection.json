@@ -1,0 +1,90 @@
+[
+  {
+    "residue": [
+      "A",
+      "  54",
+      " ",
+      "GLN"
+    ],
+    "available": [
+      "A",
+      "B"
+    ],
+    "chosen": "B",
+    "candidate_occupancies": {
+      "A": 0.43,
+      "B": 0.57
+    },
+    "candidate_atom_counts": {
+      "A": 9,
+      "B": 9
+    },
+    "closest_to_donepezil_A": 30.259
+  },
+  {
+    "residue": [
+      "A",
+      " 313",
+      " ",
+      "GLU"
+    ],
+    "available": [
+      "A",
+      "B"
+    ],
+    "chosen": "B",
+    "candidate_occupancies": {
+      "A": 0.45,
+      "B": 0.55
+    },
+    "candidate_atom_counts": {
+      "A": 9,
+      "B": 9
+    },
+    "closest_to_donepezil_A": 21.632
+  },
+  {
+    "residue": [
+      "A",
+      " 381",
+      " ",
+      "HIS"
+    ],
+    "available": [
+      "A",
+      "B"
+    ],
+    "chosen": "A",
+    "candidate_occupancies": {
+      "A": 0.54,
+      "B": 0.46
+    },
+    "candidate_atom_counts": {
+      "A": 10,
+      "B": 10
+    },
+    "closest_to_donepezil_A": 22.032
+  },
+  {
+    "residue": [
+      "A",
+      " 525",
+      " ",
+      "ARG"
+    ],
+    "available": [
+      "A",
+      "B"
+    ],
+    "chosen": "B",
+    "candidate_occupancies": {
+      "A": 0.44,
+      "B": 0.56
+    },
+    "candidate_atom_counts": {
+      "A": 11,
+      "B": 11
+    },
+    "closest_to_donepezil_A": 18.732
+  }
+]

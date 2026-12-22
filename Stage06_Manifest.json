@@ -1,0 +1,42 @@
+{
+  "rdkit_version": "2025.09.4",
+  "source": "Stage 03 conformers",
+  "optimization": "UFF, maxIts=2000, energyTol=1e-6, forceTol=1e-4",
+  "limitations": [
+    "UFF is a molecular mechanics model, not experimental validation",
+    "SDF files are not protonation/tautomer/solvent-validated docking inputs",
+    "Energy values are not comparable across different compounds",
+    "Matching canonical isomeric SMILES does not replace validation of target structure and 3D stereochemistry",
+    "No docking or RMSD redocking has been performed"
+  ],
+  "summary": {
+    "Astaxanthin": {
+      "retained": 9,
+      "converged": 9,
+      "excluded_isomers": 1,
+      "nonconverged": 0,
+      "unparameterized": 0
+    },
+    "Fucoxanthin": {
+      "retained": 12,
+      "converged": 12,
+      "excluded_isomers": 0,
+      "nonconverged": 0,
+      "unparameterized": 0
+    },
+    "Fucoxanthinol": {
+      "retained": 11,
+      "converged": 11,
+      "excluded_isomers": 0,
+      "nonconverged": 0,
+      "unparameterized": 0
+    },
+    "Phycocyanobilin": {
+      "retained": 12,
+      "converged": 12,
+      "excluded_isomers": 0,
+      "nonconverged": 0,
+      "unparameterized": 0
+    }
+  }
+}

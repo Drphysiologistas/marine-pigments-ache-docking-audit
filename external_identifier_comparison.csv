@@ -1,0 +1,5 @@
+compound,conformer_count,local_reconstructed_InChIKey,PubChem_CID,PubChem_reference_InChIKey,match,reference_url,interpretation
+Astaxanthin,9,MQZIGYBFDRPAKN-UWFIBFSHSA-N,5281224,MQZIGYBFDRPAKN-UWFIBFSHSA-N,YES,https://pubchem.ncbi.nlm.nih.gov/compound/5281224,Identity matches selected reference stereochemical identifier; protonation-state suitability not established
+Fucoxanthin,12,SJWWTRQNNRNTPU-ABBNZJFMSA-N,5281239,SJWWTRQNNRNTPU-ABBNZJFMSA-N,YES,https://pubchem.ncbi.nlm.nih.gov/compound/5281239,Identity matches selected reference stereochemical identifier; protonation-state suitability not established
+Fucoxanthinol,11,NZEPSBGUXWWWSI-FWFPOGQTSA-N,11273547,NZEPSBGUXWWWSI-FWFPOGQTSA-N,YES,https://pubchem.ncbi.nlm.nih.gov/compound/11273547,Identity matches selected reference stereochemical identifier; protonation-state suitability not established
+Phycocyanobilin,12,NNMALANKTSRILL-GSZAROSWSA-N,5280816,NNMALANKTSRILL-GSZAROSWSA-N,YES,https://pubchem.ncbi.nlm.nih.gov/compound/5280816,Identity matches selected reference stereochemical identifier; protonation-state suitability not established

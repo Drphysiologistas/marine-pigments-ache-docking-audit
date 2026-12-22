@@ -1,0 +1,8 @@
+compound,vina_mean,vina_sd,n_seeds,published_value,assay,enzyme_source,reference_doi
+Fucoxanthinol,-12.156,0.129,10,not reported,,,
+Fucoxanthin,-12.127,0.203,10,IC50 81.2 uM,"Ellman, 96-well",rat brain homogenate,10.3390/md14040067
+Donepezil_neutral,-11.992,0.011,10,IC50 6.7 nM,"in vitro, cited secondarily",rat brain homogenate,10.1097/WNF.0b013e3181c71be9
+Donepezil_protonated,-11.661,0.014,10,IC50 6.7 nM,"in vitro, cited secondarily",rat brain homogenate,10.1097/WNF.0b013e3181c71be9
+Astaxanthin,-10.285,0.207,10,not reported,,,
+Asimilobine_R_minus,-10.245,0.008,10,IC50 > 100 uM (censored),human AChE assay,human,10.1021/np060268p
+Phycocyanobilin,-9.410,0.026,10,not reported,,,

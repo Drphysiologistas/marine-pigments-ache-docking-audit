@@ -1,0 +1,7 @@
+Ligand_state,n_seeds,mean_kcal_mol,sd_kcal_mol,min,max,range,vina_version,box,exhaustiveness
+Fucoxanthinol_conf11,10,-12.186,0.221,-12.480,-11.730,0.750,v1.2.5,28 x 20 x 25,16
+Fucoxanthin_conf06,10,-12.108,0.141,-12.280,-11.840,0.440,v1.2.5,28 x 20 x 25,16
+Astaxanthin_3S3S_conf08,10,-10.266,0.271,-10.540,-9.817,0.723,v1.2.5,28 x 20 x 25,16
+Phycocyanobilin_conf02,10,-9.392,0.021,-9.438,-9.373,0.065,v1.2.5,28 x 20 x 25,16
+Donepezil_neutral,10,-11.988,0.012,-12.000,-11.960,0.040,v1.2.5,28 x 20 x 25,16
+Donepezil_protonated,10,-11.671,0.013,-11.690,-11.640,0.050,v1.2.5,28 x 20 x 25,16

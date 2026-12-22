@@ -1,0 +1,9 @@
+compound,seed,original_contact_residues,expanded_contact_residues,shared_residues,union_residues,residue_jaccard,original_atom_pairs_4A,expanded_atom_pairs_4A,centroid_shift_A,direct_RMSD_A,max_atom_shift_A,original_unique_residues,expanded_unique_residues
+Astaxanthin_3S3S_conf08,3102,20,19,15,24,0.625,82,87,1.804,3.13,6.104,ASP74; HIS287; ILE451; SER125; TYR72,GLN291; GLY122; LEU289; SER293
+Astaxanthin_3S3S_conf08,3103,21,19,18,22,0.818,94,88,1.637,2.524,4.89,ASP74; ILE451; SER125,GLY122
+Fucoxanthin_conf06,3102,18,19,16,21,0.762,114,128,0.473,3.012,9.721,GLN291; SER203,ARG296; HIS287; SER293
+Fucoxanthin_conf06,3103,20,21,16,25,0.64,106,108,1.38,17.95,26.209,GLY126; LEU130; SER125; TYR133,ASP74; GLN250; GLU202; PRO290; SER203
+Fucoxanthinol_conf11,3102,20,20,20,20,1.0,113,108,0.256,0.301,0.395,,
+Fucoxanthinol_conf11,3103,19,19,17,21,0.81,115,108,0.102,1.591,3.394,ARG296; VAL294,PHE295; PRO290
+Phycocyanobilin_conf02,3102,13,13,13,13,1.0,81,84,0.07,0.476,2.839,,
+Phycocyanobilin_conf02,3103,13,13,13,13,1.0,79,85,0.128,0.218,0.57,,

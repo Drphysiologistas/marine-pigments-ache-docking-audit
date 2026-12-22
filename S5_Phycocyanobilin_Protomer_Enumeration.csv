@@ -1,0 +1,5 @@
+mask,state,formal_charge,isomeric_smiles,formula,scope
+0,neutral,0,C/C=C1C(=C/c2[nH]c(/C=c3\[nH]/c(=C\C4=NC(=O)C(CC)=C4C)c(C)c3CCC(=O)O)c(CCC(=O)O)c2C)/NC(=O)[C@@H]/1C,C33H38N4O6,enumerated from source SDF; no pKa calculation or redocking
+1,monoanion,-1,C/C=C1C(=C/c2[nH]c(/C=c3\[nH]/c(=C\C4=NC(=O)C(CC)=C4C)c(C)c3CCC(=O)[O-])c(CCC(=O)O)c2C)/NC(=O)[C@@H]/1C,C33H37N4O6-,enumerated from source SDF; no pKa calculation or redocking
+2,monoanion,-1,C/C=C1C(=C/c2[nH]c(/C=c3\[nH]/c(=C\C4=NC(=O)C(CC)=C4C)c(C)c3CCC(=O)O)c(CCC(=O)[O-])c2C)/NC(=O)[C@@H]/1C,C33H37N4O6-,enumerated from source SDF; no pKa calculation or redocking
+3,dianion,-2,C/C=C1C(=C/c2[nH]c(/C=c3\[nH]/c(=C\C4=NC(=O)C(CC)=C4C)c(C)c3CCC(=O)[O-])c(CCC(=O)[O-])c2C)/NC(=O)[C@@H]/1C,C33H36N4O6-2,enumerated from source SDF; no pKa calculation or redocking
